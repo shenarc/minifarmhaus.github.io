@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Farmhaus</title>
+  <meta name="description" content="Mini Farmhaus – sharing small farm life, beginner gardening tips, and simple living." />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #f6f8f5;
+      color: #2f3e2f;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #6b8e23, #8fbc8f);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: inline-block;
+      background: #6b8e23;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #556b2f;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mini Farmhaus 🌱</h1>
+    <p>Growing a little farm life, one plant at a time. Beginner-friendly gardening, mini harvests, and simple living.</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Welcome to Mini Farmhaus</h2>
+      <p>
+        Mini Farmhaus is our small space where we grow, learn, and enjoy the slow joy of farm life.
+        From newbie gardening tips to everyday farm moments — this is our journey.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>What We Share 🌿</h2>
+      <ul>
+        <li>Beginner gardening tips</li>
+        <li>Mini farm updates & harvests</li>
+        <li>Real mistakes & learning moments</li>
+        <li>Simple living inspiration</li>
+      </ul>
+    </div>
+
+    <div class="card" style="text-align:center;">
+      <h2>Follow Our Journey</h2>
+      <p>Join us on Facebook for daily farm updates and cozy garden vibes.</p>
+      <!-- Replace the link below with your actual Facebook page URL -->
+      <a class="btn" href="https://www.facebook.com/" target="_blank">Visit Our Facebook Page</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Mini Farmhaus • Growing slow, growing happy 🌱
+  </footer>
+
+</body>
+</html>
